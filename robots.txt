@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://safariweeks.com/sitemap.xml

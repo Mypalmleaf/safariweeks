@@ -1,0 +1,23 @@
+# SafariWeeks
+
+> Plan an African safari: when to go, costs, operators
+
+SafariWeeks is an information site. It does not organise or sell trips and takes no money from travellers. No safari is listed yet.
+
+## Deutsch
+
+Wohin und wann auf Safari, was sie wirklich kostet und wie du einen Anbieter prüfst: sieben Länder Afrikas, mit Quellen.
+
+- [Wohin und wann?](https://safariweeks.com/de/wohin-wann/): Welches Safari-Land lohnt sich in welchem Monat? Reisezeit für sieben Länder Afrikas auf einen Blick.
+- [Beste Reisezeit für eine Safari, Land für Land](https://safariweeks.com/de/ratgeber/beste-reisezeit/): Trockenzeit, große Wanderung, Flut im Okavango-Delta und Gorillas. Welcher Monat zu welchem Safari-Land passt.
+- [Was kostet eine Safari wirklich?](https://safariweeks.com/de/ratgeber/safari-kosten/): Tagessätze, Parkgebühren, Gorilla-Permits, Flüge und Trinkgeld. So rechnest du zwei Safari-Angebote ehrlich nebeneinander.
+- [Seriösen Safari-Anbieter erkennen](https://safariweeks.com/de/ratgeber/serioesen-anbieter-erkennen/): Lizenz, Verband, Absicherung deiner Anzahlung und Guide-Sprache. Die Prüfung vor der ersten Zahlung.
+
+## English
+
+Where and when to go on safari, what it really costs and how to check an operator: seven African countries, with sources.
+
+- [Where and when?](https://safariweeks.com/en/where-and-when/): Which safari country is worth it in which month? The best time for seven African countries at a glance.
+- [The best time for a safari, country by country](https://safariweeks.com/en/guides/best-time-for-safari/): Dry season, the great migration, the Okavango flood and gorillas. Which month suits which safari country.
+- [What does a safari really cost?](https://safariweeks.com/en/guides/safari-cost/): Daily rates, park fees, gorilla permits, flights and tips. How to put two safari quotes side by side fairly.
+- [How to check a safari operator](https://safariweeks.com/en/guides/how-to-check-a-safari-operator/): Licence, association, protection for your deposit and guide language. What to check before you pay anything.
